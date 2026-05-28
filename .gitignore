@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# DB and cache folders
+.chroma/
+.pytest_cache/
+
+# System files
+.DS_Store
+
+# Temporary files
+scratch/
+
